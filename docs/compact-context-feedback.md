@@ -1,5 +1,129 @@
 # 原文查閱回饋索引
 
+- [2026-11-22 +0800：狂戰世界女妖末段三回春三血怒名276／實244MP，三份完整原文仍保32MP差未知；末血怒實擊正式勝，不定位免費／退款，與元素24／40差分離](context-feedback/2026-11.md#2026-11-22-berserk-worldice-mp32-gap)。
+
+- [2026-11-22 +0800：元素另代世界女妖22風暴17神蛟名1152／實1112MP，三份原文仍保40MP差未知；末風暴有實擊，不推免費終殺，與舊24MP差分離](context-feedback/2026-11.md#2026-11-22-element-worldice-mp40-gap)。
+
+- [2026-11-22 +0800：元素新代世界女妖名832／實808MP，三份原文確認24MP差仍未知；末秘法有實擊，不推免費終殺或退款，按實缺恢復、不改parser](context-feedback/2026-11.md#2026-11-22-element-worldice-mp24-gap)。
+
+- [2026-11-22 +0800：狂戰105免費入場原文未列重傷；完整原文核與精簡一致，是摘要誤標，最新續行改為高攻／雙受缺口，不改parser或盲攻](context-feedback/2026-11.md#2026-11-22-berserk105-no-grievous-label)。
+
+- [2026-11-21 04:06 +0800：風公開裝備力13668與舊原生13667差1；兩端原文完整；新本人榜仍13667、神甲1963對公開1964，不猜取整或新提升](context-feedback/2026-11.md#2026-11-21-wind-public-native-power-one-point)。
+
+- [2026-11-21 02:09 +0800：鐵壁全列庫只見1–84/333，兩次補查用盡；complete非完整性證明。03:10戰後新333庫齊只建新邊界、不回填舊缺頁；未查original或改parser](context-feedback/2026-11.md#2026-11-21-iron-inventory-first-page-only)。
+
+- [2026-11-21 00:33 +0800：回查公開頁原文取得「星核破壞者拳套·神」完整名稱；摘要簡稱造成錯誤查詢，非parser bug，不從零結果排除真正候選](context-feedback/2026-11.md#2026-11-21-sage-star-knuckles-exact-name)。
+
+- [2026-11-20 23:44 +0800：咒猛獁首咒安全撤退前缺MP餘額，30只記名費；非精簡漏字、未查original，後場熔岩實44另立界不回填](context-feedback/2026-11.md#2026-11-20-curse-mammoth-probe-mp-gap)。
+
+- [2026-11-20 22:31 +0800：賢巨蠍分寶核金差，history省尾原文找回17分自報16383G；兩自報另帳後8621G閉合，陰舊停掛缺證未解除](context-feedback/2026-11.md#2026-11-20-sage-worldscorpion-autoreport16383)。
+
+- [2026-11-20 22:03 +0800：鐵壁世界猛獁熊力終殺名扣10，前後status同69MP；三份原文完整一致，鐵實707MP與名717分列，原因未知、不推固定免扣或沖舊差](context-feedback/2026-11.md#2026-11-20-iron-worldmammoth-final-mp10)。
+
+- [2026-11-20 21:35 +0800：陰陽停掛兩補未見回執，新status確認已停；區間68133G未逐回執歸因，另建完整庫手動邊界，不重開補查／重送或以後場收益填帳](context-feedback/2026-11.md#2026-11-20-yin-stop-receipt-gap)。
+
+- [2026-11-20 19:45 +0800：元素新代世界泰坦終殺名扣40，前後status皆1676MP；三份原文一致，差定位到終殺區間但原因仍未知，實1976MP分段免費恢復、不推固定免扣或沖銷舊差](context-feedback/2026-11.md#2026-11-20-element-worldtitan-final-mp40)。
+
+- [2026-11-20 18:38 +0800：元素世界星神終殺列吸至1343，新status1249／差94，兩份原文一致；按較低HP免費恢復，不猜機制或修parser，本場416MP名實相符](context-feedback/2026-11.md#2026-11-20-element-worldstar-hp94)。
+
+- [2026-11-20 17:00 +0800：風行神臂鎧optimizer超限，原文首頁核全域無推薦；新全庫及雙手inspect後只做已證單手純提升，未填其他備品未知零／改權重，原手保留](context-feedback/2026-11.md#2026-11-20-wind-arm-optimizer-truncated)。
+
+- [2026-11-20 16:50 +0800：元素世界泰坦16風暴／13神護名義848MP，status核實耗808，少扣40原因未知；兩份原文一致，原因未知，不猜終殺免扣／不重送](context-feedback/2026-11.md#2026-11-20-element-worldtitan-mp40)。
+
+- [2026-11-20 +0800：鐵壁導航返回後Agent保存整份結果使store滿額；新history確認已到瞭望台，較早頁展示缺尾但原文仍有移動，不重跑導航／不填未見流程state](context-feedback/2026-11.md#2026-11-20-iron-navigation-store-history)。
+
+- [2026-11-20 13:03 +0800：鐵壁反傷使維斯0HP，但look仍戰鬥中、金未增；兩來源原文無正式結算，非精簡漏字，不以0HP當勝利](context-feedback/2026-11.md#2026-11-20-iron-vis-thorns-zero)。
+
+- [2026-11-20 12:29 +0800：陰陽停掛原文未逐列精晶；含原生尾款的完整庫區間精17晶4，不當手動正式精2晶1，餘精15晶3未逐項歸因；非精簡漏字](context-feedback/2026-11.md#2026-11-20-yin-idletail-materials)。
+
+- [2026-11-20 11:29 +0800：元素世界猛獁末風暴神吸列1343，新status1236，差107HP；兩端原文同、非精簡漏字，按新狀態免費恢復，舊差分帳](context-feedback/2026-11.md#2026-11-20-element-worldmammoth-hp107)。
+
+- [2026-11-20 11:07 +0800：劍聖獅鷲／熔岩正式明列精3，前後完整庫卻增精4；五來源原文確認非精簡漏字，多1未歸因，不混其他角自動回報](context-feedback/2026-11.md#2026-11-20-sword-griffin-lava-essence1)。
+
+- [2026-11-20 10:49 +0800：元素世界獅鷲末火球神吸列1343，隨後status1219，差124HP；兩端原文同、非精簡漏字，按新狀態免費恢復，舊差分帳](context-feedback/2026-11.md#2026-11-20-element-worldgriffin-hp124)。
+
+- [2026-11-20 09:53 +0800：元素世界女妖末風暴神吸列滿1343，隨後status卻1211，相差132HP；兩端original同、非精簡漏字，差額保留並按新狀態免費恢復](context-feedback/2026-11.md#2026-11-20-element-worldice-hp132)。
+
+- [2026-11-20 08:10 +0800：風行未持神獅鷲弓inspect只ATK796，公開圖鑑另列AGI518；原文確認不是精簡漏字，不補零／付款試裝](context-feedback/2026-11.md#2026-11-20-wind-bow-god-agi)。
+
+- [2026-11-20 05:26–05:28 +0800：大德第4次單拆兩次補查未見即停，獨立研究後新庫核現況、補該庫分頁取得遲到正式回執與332完整列，再新status續行；不重送、不只靠數量回填](context-feedback/2026-11.md#2026-11-20-druid-delayed-dismantle4)。
+
+- [2026-11-20：元素單拆後背包尾頁延遲，兩次補查用完；本機已保存完整來源，original八頁核342列與熊爪2→1／碎2→4，不第三次查history](context-feedback/2026-11.md#2026-11-20-element-dismantle-tail)。
+
+- [2026-11-20：大德村至雷紋台地導航結果被RPC診斷擠截；原文核12步、0G，未重送／放寬排王](context-feedback/2026-11.md#2026-11-20-druid-nav31)。
+
+- [2026-11-20：風行世界女妖末咒原文列MP−12，但全段名264／實252，差12未解；保留兩端，不推免費終殺](context-feedback/2026-11.md#2026-11-20-wind-world-mp12)。
+
+- [2026-11-20：兌熔核魔刃後歷史尾端省略；原文核稱號31/40與589件，其餘進度不變](context-feedback/2026-11.md#2026-11-20-sword-titles589-history)。
+
+- [2026-11-19：劍聖獅鷲47,497G歷史正式勝原文復核，嵐空甲39片路線仍須新現身／資源，不沿舊盾](context-feedback/2026-11.md#2026-11-19-sword-griffin47497-receipt)。
+
+- [2026-11-19：劍聖維斯39片歷史本人正式回執原文復核；僅供冷卻基準，不刷新現身／資源或沿舊盾](context-feedback/2026-11.md#2026-11-19-sword-vis39-receipt)。
+
+- [2026-11-19：陰陽309庫備神靴屬性候選；optimizer超限原文首頁核推薦／參照空及inspect缺口，不填零或繞過](context-feedback/2026-11.md#2026-11-19-yin-boots-optimizer)。
+
+- [2026-11-19：劍聖因陀8,670G後348庫，history省略尾訊息；original補313–348與精晶，未重送背包](context-feedback/2026-11.md#2026-11-19-sword-indra8670-inventory)。
+
+- [2026-11-19：劍聖snapshot歷史超限，original確認空knownWins僅保存範圍；另核本人16:50因陀正式回執與status，不以舊原文刷新當前資格或盾](context-feedback/2026-11.md#2026-11-19-sword-indra-history-scope)。
+
+- [2026-11-19：大德量產餘件的秘銀護符／秘銀靴／鋼鐵靴inspect原文漏AGI14／40／25；保留全庫屬性及末件，不補零或把看板180碎全當預算](context-feedback/2026-11.md#2026-11-19-druid-disposal-agi)。
+
+- [2026-11-19 20:42 +0800：元素世界猛獁末擊吸血顯示滿HP，新status仍缺114；兩原文核差異，MP1038與金帳獨立閉合，北返新全復](context-feedback/2026-11.md#2026-11-19-element-world-hp114)。
+
+- [2026-11-19：補記維斯8,215G勝場，history超限後original核兩春兩破一熊力／198MP及熔核甲33片、刀38片；不重送或刷新歷史資格](context-feedback/2026-11.md#2026-11-19-sword8215-history)。
+
+- [2026-11-19：賢者新310庫等權optimizer省略payload，原文確認掛機／缺inspect／個體參照阻擋；未為法手改權重或先付工藝](context-feedback/2026-11.md#2026-11-19-sage-live-optimize310)。
+
+- [2026-11-19：劍聖世界王前348庫，history可見列不同；original還原同次完整348列，未重送背包](context-feedback/2026-11.md#2026-11-19-sword-world-inventory348)。
+
+- [2026-11-19：劍聖舊庫普通孢／蛟橙裝與原九王3/9交核；新codex初五神話掉率0只限列明來源，不排除其他途徑或宣稱稱號不可得](context-feedback/2026-11.md#2026-11-19-sword-ordinary-series-source)。
+
+- [2026-11-19：風行六穿精煉inspect可補部分缺軸；備用星輝疾靴原文仍漏AGI270，不手填零或繞過整體optimizer](context-feedback/2026-11.md#2026-11-19-wind-inspect-shoes-missing-agi)。
+
+- [2026-11-19 17:09 +0800：風行冰縛神冠新持inspect仍反23%、新庫／進化回執反22%；原文核差異及optimizer缺軸，未換裝／未試穿](context-feedback/2026-11.md#2026-11-19-wind-ice-crown-passive)。
+
+- [2026-11-19 15:47 +0800：咒術世界女妖末七技名180／實160MP，三原文仍差20；不推免費火球或回填舊差額](context-feedback/2026-11.md#2026-11-19-curse-world-mp20)。
+
+- [2026-11-19 14:21 +0800：賢者世界獅鷲第三段名416／實376MP，三份原文核差40；未推免費末擊或回填舊差額](context-feedback/2026-11.md#2026-11-19-sage-world-mp40)。
+
+- [2026-11-19 11:59 +0800：比較狂戰舊英雄覆命，bears_original分支無索引；保留歷史線索、不猜NPC語法或借別角驗收](context-feedback/2026-11.md#2026-11-19-berserk-hero-original-missing)。
+
+- [2026-11-19 10:12 +0800：驛站小蜜任務指定深藍(47)、公開47回聲／55深藍；原文核差異後按47路線正式覆命，未去55或猜採集](context-feedback/2026-11.md#2026-11-19-sword-xiaomi-room47)。
+
+- [2026-11-19 09:35 +0800：風行新冰縛頭冠optimizer省略payload，原文核來源順序及效果缺證；無推薦，不試裝／付款](context-feedback/2026-11.md#2026-11-19-wind-ice-crown-optimize)。
+
+- [2026-11-19 09:23 +0800：風行世界猛獁417／387、女妖477／447、獅鷲387／357MP均差30，兩端原文未解；不推固定回魔或免扣](context-feedback/2026-11.md#2026-11-19-wind-world-mammoth-mp)。
+
+- [2026-11-19 08:08 +0800：賢者BOSS長history尾端省略，原文核冰縛女妖同3%毒傷與掉落候選；不當新種類或安全上界](context-feedback/2026-11.md#2026-11-19-sage-banshee-candidate)。
+
+- [2026-11-19 07:15 +0800：陰陽optimizer省略payload，原文核掛機／特殊列缺證，不補零試裝](context-feedback/2026-11.md#2026-11-19-yin-optimize584)。
+
+- [2026-11-19 06:36 +0800：劍聖因陀舊正式勝配新掛機、片數核私人資格，不從公共存活放行](context-feedback/2026-11.md#2026-11-19-sword-indra41-cooldown)。
+
+- [2026-11-19 06:32 +0800：劍聖獅鷲導航因RPC明細展示截斷，主結果與末go原文核雷紋台地，不重跑](context-feedback/2026-11.md#2026-11-19-sword39-griffin-nav)。
+
+- [2026-11-19 04:56 +0800：劍聖導航限流末步原文核幽光菇徑，下一status未派送，停批不重送](context-feedback/2026-11.md#2026-11-19-sword39-nav-rate)。
+
+- [2026-11-19 04:51 +0800：劍聖因陀前次正式勝原文配新本人／近期掛機核候選，不以空knownWins或公共活放行](context-feedback/2026-11.md#2026-11-19-sword39-indra)。
+
+- [2026-11-19 04:06 +0800：鐵壁58核原挑戰生成模板，配新本人及同層觀測，不沿舊盾](context-feedback/2026-11.md#2026-11-19-iron58-template)。
+
+- [2026-11-19 04:03 +0800：陰陽新309庫optimizer仍缺特殊列證據，不繞過換裝](context-feedback/2026-11.md#2026-11-19-yin35-optimizer)。
+
+- [2026-11-19 03:19 +0800：風行optimizer payload省略，原文核換裝局部缺證，不繞過；獨立原裝精煉另核](context-feedback/2026-11.md#2026-11-19-wind-optimizer-crown)。
+
+- [2026-11-19 02:48 +0800：劍聖導航限流，原文核9步至孢子林、pending空；停止本批、不重送](context-feedback/2026-11.md#2026-11-19-sword-nav-rate)。
+
+- [2026-11-19 01:21 +0800：劍聖因陀本人正式勝原文定位，配新近期紀錄核候選，不以空snapshot或公開板放行](context-feedback/2026-11.md#2026-11-19-sword-indra-win)。
+
+- [2026-11-19 00:56 +0800：陰陽新全庫與雙靴inspect後optimizer仍無可套用推薦，原文確認局部缺證，不繞過換裝](context-feedback/2026-11.md#2026-11-19-yin-fresh-boots)。
+
+- [2026-11-19 00:46 +0800：大德工藝歷史補定位超限，原文首段不足，縮小history完整核榜與免費資格](context-feedback/2026-11.md#2026-11-19-druid-history-window)。
+
+- [2026-11-18 23:58 +0800：劍聖獅鷲戰原文確認額外星蝕、來源待核；不當現穿被動或下手安全保證](context-feedback/2026-11.md#2026-11-18-sword-griffin-eclipse)。
+
+- [2026-11-18 21:38 +0800：陰陽optimizer超限，原文核來源失效與特殊列缺證、空推薦；不繞過換裝](context-feedback/2026-11.md#2026-11-18-yin-optimizer)。
+
 - [2026-11-10 07:34 +0800：陰陽輪值309全庫與兩靴inspect後，原文確認其他特殊列缺證、空推薦；不重查同負面、不繞過換裝](context-feedback/2026-11.md#2026-11-10-yin-optimizer-0727)。
 
 - [2026-11-10 02:26 +0800：陰陽optimizer完整payload省略；原文核status失效與空推薦，先刷新來源再評靴](context-feedback/2026-11.md#2026-11-10-yin-optimizer-source-refresh)。
