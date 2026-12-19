@@ -27,7 +27,7 @@ jobs:
           token: ${{ secrets.PAT_TOKEN }}
       - uses: actions/setup-node@v7
         with:
-          node-version: 26
+          node-version: ^26.15.1
           cache: npm
       - name: Bump version
         run: |
